@@ -1,22 +1,28 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050816,30:101B40,65:3157A4,100:00D4FF&text=SHADOW%20GAMER&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=DEVELOPER%20%E2%80%A2%20BUILDER%20%E2%80%A2%20TECH%20ENTHUSIAST&descAlignY=60&descSize=15&animation=twinkling" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050816,25:101B40,55:164E9B,80:087EA4,100:00D4FF&text=SHADOW%20GAMER&fontColor=FFFFFF&fontSize=64&fontAlignY=36&desc=DEVELOPER%20%7C%20BUILDER%20%7C%20INNOVATOR&descAlignY=58&descSize=17&animation=twinkling" />
 
 <br/>
 
+<a href="https://github.com/ShadowGamerIND37">
+<img src="https://img.shields.io/badge/GitHub-ShadowGamerIND37-0D1117?style=for-the-badge&logo=github&logoColor=00D4FF"/>
+</a>
 <a href="https://github.com/ShadowGamerIND37?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_Projects-14213D?style=for-the-badge&logo=github&logoColor=00D4FF"/>
+<img src="https://img.shields.io/badge/PROJECTS-Explore-14213D?style=for-the-badge&logo=github&logoColor=00D4FF"/>
 </a>
 <a href="https://github.com/ShadowGamerIND37?tab=stars">
-<img src="https://img.shields.io/badge/My_Stars-14213D?style=for-the-badge&logo=githubsponsors&logoColor=00D4FF"/>
-</a>
-<a href="https://github.com/ShadowGamerIND37">
-<img src="https://img.shields.io/badge/Follow_Me-14213D?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/STARS-My%20Stars-14213D?style=for-the-badge&logo=githubsponsors&logoColor=00D4FF"/>
 </a>
 
-### Welcome to my GitHub profile!
+<br/><br/>
 
-**Turning ideas into code, and code into real projects.**
+<img src="https://komarev.com/ghpvc/?username=ShadowGamerIND37&label=PROFILE%20VIEWS&color=087EA4&style=for-the-badge" />
+
+<br/><br/>
+
+### Building ideas. Creating technology. Making things happen.
+
+*Welcome to my corner of GitHub!*
 
 </div>
 
@@ -26,97 +32,146 @@
 
 ```yaml
 username: ShadowGamerIND37
+display_name: Shadow Gamer
 role: Developer & Project Builder
+
 interests:
   - Software Development
   - Cloud Hosting & Virtualization
   - Minecraft Infrastructure
   - Discord Bots & Automation
+  - Backend Development
   - Web Applications & APIs
-currently_building: TGVPANEL
+
+currently_building:
+  - TGVPANEL
+  - Minecraft & Hosting Tools
+
 mindset: Build. Improve. Innovate.
 ```
 
-- 🚀 Building projects, tools and useful applications.
-- ☁️ Exploring cloud infrastructure, virtualization and hosting technologies.
-- 🎮 Developing Minecraft-related tools and server infrastructure.
-- 🤖 Interested in Discord bots, automation and backend development.
-- 💡 Always learning and experimenting with new technologies.
+- 🚀 Building software, applications and developer tools.
+- ☁️ Exploring virtualization, cloud infrastructure and hosting technologies.
+- 🎮 Developing Minecraft-related projects and server infrastructure.
+- 🤖 Creating Discord bots, automation systems and backend services.
+- 🔧 Experimenting with new technologies and improving existing projects.
 
 ## 🚀 FEATURED PROJECTS
 
+<div align="center">
+
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🖥️ TGVPANEL
+<h3>🖥️ TGVPANEL</h3>
 
-Enterprise-focused virtualization and cloud hosting control panel.
+Enterprise-focused virtualization and cloud hosting management platform.
 
-<a href="https://github.com/ShadowGamerIND37/TGVPANEL">View Repository →</a>
+**Focus:** VPS provisioning, virtualization and infrastructure management.
+
+<a href="https://github.com/ShadowGamerIND37/TGVPANEL">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-00A6D6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🐳 DockerVps
+<h3>🐳 DockerVps</h3>
 
 Docker-based VPS management and provisioning project.
 
-<a href="https://github.com/ShadowGamerIND37/DockerVps">View Repository →</a>
+**Focus:** Containerized VPS infrastructure and automation.
+
+<a href="https://github.com/ShadowGamerIND37/DockerVps">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-00A6D6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🎮 TGLauncher
+<h3>🎮 TGLauncher</h3>
 
 Minecraft launcher development and experimentation.
 
-<a href="https://github.com/ShadowGamerIND37">View Projects →</a>
+**Focus:** Launcher development and Minecraft client experience.
+
+<a href="https://github.com/ShadowGamerIND37/OneLauncher">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-00A6D6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 💳 TGGateways
+<h3>💳 TGGateways</h3>
 
 Self-hosted payment gateway and UPI checkout project.
 
-<a href="https://github.com/ShadowGamerIND37/tggateways">View Repository →</a>
+**Focus:** Merchant payments and payment confirmation automation.
+
+<a href="https://github.com/ShadowGamerIND37/tggateways">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-00A6D6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🤖 Xypher
+<h3>🤖 Xypher</h3>
 
 Feature-rich Discord bot project.
 
-<a href="https://github.com/ShadowGamerIND37">View Projects →</a>
+**Focus:** Discord bot development and automation.
+
+<a href="https://github.com/ShadowGamerIND37?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-00A6D6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ⚡ More Projects
+<h3>⚡ More Projects</h3>
 
-Explore my other repositories and experiments.
+Discover more of my repositories, experiments and development work.
 
-<a href="https://github.com/ShadowGamerIND37?tab=repositories">Explore All →</a>
+<a href="https://github.com/ShadowGamerIND37?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20ALL-00A6D6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
 </table>
 
+</div>
+
+---
+
 ## ⚙️ TECHNOLOGIES & TOOLS
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,nodejs,python,java,html,css,php,express,sqlite,mysql,docker,linux,git,github,vscode&theme=dark" />
+### Languages
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,php,html,css" />
+
+### Frameworks & Runtime
+
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+
+### Databases & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,docker,linux,git,github" />
+
+### Development Environment
+
+<img src="https://skillicons.dev/icons?i=vscode" />
 
 </div>
+
+---
 
 ## 📊 GITHUB STATISTICS
 
@@ -124,7 +179,7 @@ Explore my other repositories and experiments.
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ShadowGamerIND37&show_icons=true&hide_border=true&bg_color=080F20&title_color=00D4FF&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShadowGamerIND37&layout=compact&hide_border=true&bg_color=080F20&title_color=00D4FF&text_color=CBD5E1" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShadowGamerIND37&layout=compact&hide_border=true&bg_color=080F20&title_color=00D4FF&text_color=CBD5E1&langs_count=8" />
 
 <br/><br/>
 
@@ -132,9 +187,11 @@ Explore my other repositories and experiments.
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ShadowGamerIND37&bg_color=080F20&color=00D4FF&line=3182CE&point=FFFFFF&area=true&hide_border=true" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ShadowGamerIND37&bg_color=080F20&color=00D4FF&line=3182CE&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
 
 </div>
+
+---
 
 ## 🏆 GITHUB TROPHIES
 
@@ -146,14 +203,34 @@ Explore my other repositories and experiments.
 
 ---
 
+## 🌐 CONNECT & EXPLORE
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00D4FF,50:3157A4,100:050816" width="100%"/>
+<a href="https://github.com/ShadowGamerIND37">
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://github.com/ShadowGamerIND37?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-Explore-14213D?style=for-the-badge&logo=github&logoColor=00D4FF"/>
+</a>
+
+<a href="https://github.com/ShadowGamerIND37?tab=stars">
+<img src="https://img.shields.io/badge/Stars-Explore-14213D?style=for-the-badge&logo=githubsponsors&logoColor=00D4FF"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:00D4FF,40:087EA4,75:164E9B,100:050816" />
 
 ### ⚡ BUILD • CODE • INNOVATE
 
-**Thanks for visiting my profile!**
+**Turning imagination into implementation.**
 
-<sub>Designed with passion by ShadowGamerIND37</sub>
+<sub>Designed & maintained by ShadowGamerIND37</sub>
 
 </div>
